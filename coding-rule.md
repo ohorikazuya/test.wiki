@@ -316,29 +316,6 @@ OK
   <div class="tab__item"></div>  <!-- ok -->
 </div>
 ```
-### cssnextを利用する場合
-
-#### @applyについて
-
-@applyを利用する場合、原則@applyで元のスタイルを上書かないように最上部に記述してください。
-
-NG
-
-```css
-.button {
-  margin-top: 10px;
-  @apply --some-theme;
-}
-```
-
-OK
-```css
-.button {
-  @apply --some-theme;
-  margin-top: 10px;
-}
-```
-
 
 #### メディアクエリについて
 * 画面幅の数値は直接書かず、custom media queriesおよび、media queries rangesを利用して下さい
