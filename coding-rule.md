@@ -305,21 +305,19 @@ OK
 ```
 
 #### メディアクエリについて
-* 画面幅の数値は直接書かず、custom media queriesおよび、media queries rangesを利用して下さい
-  * http://cssnext.io/features/#custom-media-queries
-  * http://cssnext.io/features/#media-queries-ranges
+* なるべく画面幅の数値は直接書かず、_util.scss内のmixinを利用してください。
 
 * メディアクエリはグローバルに書かず、各セレクタ内で定義するようにしてください。
 
 NG
 
 ```css
-.pc {
+.sp {
   display: block;
 }
 
-@media (--mediaquery-smartphone) {
-  .pc {
+@include sp{
+  .sp {
     display: none;
   }
 }
@@ -327,9 +325,9 @@ NG
 OK
 
 ```css
-.pc {
+.sp {
   display: block;
-  @media (--mediaquery-smartphone) {
+  @include sp{
     display: none;
   }
 }
